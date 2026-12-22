@@ -13,7 +13,8 @@ motion that moves the first part of the group onto it. The answers can be checke
 | `lib/baselines.mjs` | Three published methods, reimplemented, and a rigid variant made for this study. Assumptions are listed in the file; the original authors have not reviewed them |
 | `answers/` | Recorded answers of the proposed method |
 | `models.json` | The 20 public IFC files (buildingSMART), with commit and hash. They are downloaded, not redistributed |
-| `results/` | Expected output of the two programs |
+| `building/` | Construction elements of the apartment building of the manuscript (444 parts: walls, slabs, beams, columns, members, plates, railings, stairs), modelled by the author. Furniture, fixtures, doors and generic objects were removed because some come from third-party catalogues |
+| `results/` | Expected output of the programs |
 
 ## Run
 
@@ -25,6 +26,7 @@ npm test               # self-test of the verifier
 npm run synthetic      # synthetic benchmark, all methods
 npm run download       # public IFC files, about 10 MB
 npm run ifc            # public IFC files, all methods
+npm run building       # construction elements of the apartment building, all methods
 ```
 
 `npm run synthetic -- ivson liu` runs only some methods (`proposed`, `ivson`, `rigid`, `vonthron`, `liu`).
@@ -45,4 +47,5 @@ the column-major 4x4 matrix that moves the first part of that group onto this on
 
 ## Not included
 
-The other 32 models of the study, some of them private, and any result that identifies them.
+The other 31 models of the study, some of them private, the parts removed from the apartment building, and any result that identifies the private models.
+The figures for the whole building in the manuscript (4,953 parts) therefore cannot be reproduced from this package.
