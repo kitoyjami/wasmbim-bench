@@ -1,0 +1,106 @@
+{
+ "repository": "buildingSMART/Sample-Test-Files",
+ "commit": "5030f652e85d3e679b392fcb38bfa3328d6d9f79",
+ "files": [
+  {
+   "name": "ifc2x3_Building-Architecture.ifc",
+   "path": "IFC 2.3.0.1 (IFC 2x3 TC1)/Simple-Scene/Building-Architecture.ifc",
+   "git_blob_sha1": "07f1b8014e74b950037f53a0547ded51b435953f"
+  },
+  {
+   "name": "ifc2x3_Building-Hvac.ifc",
+   "path": "IFC 2.3.0.1 (IFC 2x3 TC1)/Simple-Scene/Building-Hvac.ifc",
+   "git_blob_sha1": "4ff261b087e62cf38cbc438c75280387986bc83f"
+  },
+  {
+   "name": "ifc2x3_Building-Landscaping.ifc",
+   "path": "IFC 2.3.0.1 (IFC 2x3 TC1)/Simple-Scene/Building-Landscaping.ifc",
+   "git_blob_sha1": "5e232c0982e6ffbf000f4bbc969ca62e564ca926"
+  },
+  {
+   "name": "ifc2x3_Building-Structural.ifc",
+   "path": "IFC 2.3.0.1 (IFC 2x3 TC1)/Simple-Scene/Building-Structural.ifc",
+   "git_blob_sha1": "fad27d36546343908439ea0b295db1c82db797b2"
+  },
+  {
+   "name": "ifc2x3_Infra-Bridge.ifc",
+   "path": "IFC 2.3.0.1 (IFC 2x3 TC1)/Simple-Scene/Infra-Bridge.ifc",
+   "git_blob_sha1": "feeb27a96a890bd0ac6e6ae73aa75ae9cf6020b4"
+  },
+  {
+   "name": "ifc2x3_Infra-Electrical.ifc",
+   "path": "IFC 2.3.0.1 (IFC 2x3 TC1)/Simple-Scene/Infra-Electrical.ifc",
+   "git_blob_sha1": "ed0510607c1d0c5cb6d95c77dbe3cf2a6438ec78"
+  },
+  {
+   "name": "ifc2x3_Infra-Landscaping.ifc",
+   "path": "IFC 2.3.0.1 (IFC 2x3 TC1)/Simple-Scene/Infra-Landscaping.ifc",
+   "git_blob_sha1": "2044ff419816aa7e598b9b76456b86ed1fb7eb24"
+  },
+  {
+   "name": "ifc2x3_Infra-Plumbing.ifc",
+   "path": "IFC 2.3.0.1 (IFC 2x3 TC1)/Simple-Scene/Infra-Plumbing.ifc",
+   "git_blob_sha1": "c72d65cba2da33812b1420f83e156e010d820688"
+  },
+  {
+   "name": "ifc2x3_Infra-Rail.ifc",
+   "path": "IFC 2.3.0.1 (IFC 2x3 TC1)/Simple-Scene/Infra-Rail.ifc",
+   "git_blob_sha1": "2bbb7e47a6a0aaf784b060bd7ed873f62f41b832"
+  },
+  {
+   "name": "ifc2x3_Infra-Road.ifc",
+   "path": "IFC 2.3.0.1 (IFC 2x3 TC1)/Simple-Scene/Infra-Road.ifc",
+   "git_blob_sha1": "5ade053d4c2c0b9b0e8448cc12486682e477692c"
+  },
+  {
+   "name": "ifc4x3_Building-Architecture.ifc",
+   "path": "IFC 4.3.2.0 (IFC 4.3 ADD2)/Simple-Scene/Building-Architecture.ifc",
+   "git_blob_sha1": "5b3509f37ca99ae1e889c9b10b0d79b809557f80"
+  },
+  {
+   "name": "ifc4x3_Building-Hvac.ifc",
+   "path": "IFC 4.3.2.0 (IFC 4.3 ADD2)/Simple-Scene/Building-Hvac.ifc",
+   "git_blob_sha1": "41a5c92a0e1cdc965d68fa8a8d09baaa9643855b"
+  },
+  {
+   "name": "ifc4x3_Building-Landscaping.ifc",
+   "path": "IFC 4.3.2.0 (IFC 4.3 ADD2)/Simple-Scene/Building-Landscaping.ifc",
+   "git_blob_sha1": "f7e0ad9b278172f3556d8e2e1de09a3f4c50fa0f"
+  },
+  {
+   "name": "ifc4x3_Building-Structural.ifc",
+   "path": "IFC 4.3.2.0 (IFC 4.3 ADD2)/Simple-Scene/Building-Structural.ifc",
+   "git_blob_sha1": "362372ffaf13f592a1c45d9ed8420423a177cea9"
+  },
+  {
+   "name": "ifc4x3_Infra-Bridge.ifc",
+   "path": "IFC 4.3.2.0 (IFC 4.3 ADD2)/Simple-Scene/Infra-Bridge.ifc",
+   "git_blob_sha1": "6faf5659b75374d3980a09f5d45ce53d7f944b6b"
+  },
+  {
+   "name": "ifc4x3_Infra-Electrical.ifc",
+   "path": "IFC 4.3.2.0 (IFC 4.3 ADD2)/Simple-Scene/Infra-Electrical.ifc",
+   "git_blob_sha1": "8b26961a66dbd0aa38dc03da586064e890fc0553"
+  },
+  {
+   "name": "ifc4x3_Infra-Landscaping.ifc",
+   "path": "IFC 4.3.2.0 (IFC 4.3 ADD2)/Simple-Scene/Infra-Landscaping.ifc",
+   "git_blob_sha1": "0b46a01d4fa653aba2e3176ef34188e09f19264a"
+  },
+  {
+   "name": "ifc4x3_Infra-Plumbing.ifc",
+   "path": "IFC 4.3.2.0 (IFC 4.3 ADD2)/Simple-Scene/Infra-Plumbing.ifc",
+   "git_blob_sha1": "ec04d90dc9abad2a1b96ca444b200a22e4de027a"
+  },
+  {
+   "name": "ifc4x3_Infra-Rail.ifc",
+   "path": "IFC 4.3.2.0 (IFC 4.3 ADD2)/Simple-Scene/Infra-Rail.ifc",
+   "git_blob_sha1": "d946fa80f31138cd6da4e66a07dffb8f4400040d"
+  },
+  {
+   "name": "ifc4x3_Infra-Road.ifc",
+   "path": "IFC 4.3.2.0 (IFC 4.3 ADD2)/Simple-Scene/Infra-Road.ifc",
+   "git_blob_sha1": "7625d7a0aa6e0a6043b6fbadd5fe00efa5f8d335"
+  }
+ ]
+}

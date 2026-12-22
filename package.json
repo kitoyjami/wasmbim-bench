@@ -1,0 +1,11 @@
+{
+  "name": "bim-rigid-copy-benchmark",
+  "version": "1.0.0",
+  "description": "Benchmark and independent 1 mm verifier for repeated geometry in BIM models",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node test.mjs", "synthetic": "node run_synthetic.mjs", "download": "node download_models.mjs", "ifc": "node run_ifc.mjs" },
+  "dependencies": { "web-ifc": "0.0.81" }
+}
