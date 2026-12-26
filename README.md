@@ -15,7 +15,7 @@ motion that moves the first part of the group onto it. The answers can be checke
 | `models.json` | The 20 public IFC files (buildingSMART), with commit and hash. They are downloaded, not redistributed |
 | `large_models.json` | The 25 larger IFC files of Table 3, with SHA-256: 17 open ones from IFC-Bench (Hugging Face, fixed revision) and eight synthetic industrial models by the author. None is stored in this repository |
 | `LICENSE`, `THIRD_PARTY.md` | Licence of the code (MIT) and notice of the code one baseline was rewritten from |
-| `LICENSE_MODELS.md` | Licence of the eight synthetic models (CC BY-NC 4.0) |
+| `LICENSE_MODELS.md` | Licence of the data: the eight synthetic models, `building/` and `answers/` (CC BY-NC 4.0) |
 | `building/` | Construction elements of the two buildings of the manuscript (`parts.json.gz`, apartments, 444 parts; `parts_2.json.gz`, house with shop, 901 parts): walls, slabs, beams, columns, members, plates, railings and stairs, modelled by the author. Furniture, fixtures, doors and generic objects were removed because some come from third-party catalogues |
 | `results/` | Expected output of the programs (`large_*.txt` with `MAX_PAIRS=1e11`) |
 
