@@ -16,7 +16,7 @@ motion that moves the first part of the group onto it. The answers can be checke
 | `large_models.json` | The 25 larger IFC files of Table 3, with SHA-256: 17 open ones from IFC-Bench (Hugging Face, fixed revision) and eight synthetic industrial models by the author. None is stored in this repository |
 | `LICENSE_MODELS.md` | Licence of the eight synthetic models (CC BY-NC 4.0) |
 | `building/` | Construction elements of the two buildings of the manuscript (`parts.json.gz`, apartments, 444 parts; `parts_2.json.gz`, house with shop, 901 parts): walls, slabs, beams, columns, members, plates, railings and stairs, modelled by the author. Furniture, fixtures, doors and generic objects were removed because some come from third-party catalogues |
-| `results/` | Expected output of the programs |
+| `results/` | Expected output of the programs (`large_*.txt` with `MAX_PAIRS=1e11`) |
 
 ## Run
 

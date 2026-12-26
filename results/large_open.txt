@@ -1,0 +1,23 @@
+sixty5_arc.ifc: proposed | 42140 parts, 2776 groups, 39364 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 1.000 mm
+sixty5_electrical.ifc: proposed | 79193 parts, 577 groups, 78616 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 1.000 mm
+sixty5_facade.ifc: proposed | 1055 parts, 63 groups, 992 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.006 mm
+sixty5_kitchen.ifc: proposed | 46573 parts, 399 groups, 46174 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.962 mm
+sixty5_plumbing.ifc: proposed | 71943 parts, 2222 groups, 69721 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 1.000 mm
+sixty5_str.ifc: proposed | 1384 parts, 272 groups, 1112 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.977 mm
+sixty5_ventilation.ifc: proposed | 38048 parts, 1172 groups, 36876 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 1.000 mm
+dental_clinic_arc.ifc: proposed | 4363 parts, 1354 groups, 3009 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 1.000 mm
+22 elements skipped: web-ifc cannot read them
+dental_clinic_mep.ifc: proposed | 34735 parts, 5996 groups, 28739 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.998 mm
+dental_clinic_str.ifc: proposed | 8569 parts, 238 groups, 8331 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.987 mm
+west_riverside_hospital_arc_ifc4.ifc: proposed | 31036 parts, 2738 groups, 28298 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.995 mm
+west_riverside_hospital_elec_ifc4.ifc: proposed | 5313 parts, 124 groups, 5189 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.901 mm
+west_riverside_hospital_fire_ifc4.ifc: proposed | 1021 parts, 29 groups, 992 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.200 mm
+west_riverside_hospital_mech_ifc4.ifc: proposed | 22041 parts, 3788 groups, 18253 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.987 mm
+west_riverside_hospital_plumb_ifc4.ifc: proposed | 11070 parts, 522 groups, 10548 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 1.000 mm
+west_riverside_hospital_sprinkle_ifc4.ifc: proposed | 21063 parts, 1828 groups, 19235 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.998 mm
+west_riverside_hospital_str_ifc4.ifc: proposed | 2925 parts, 514 groups, 2411 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.962 mm
+┌─────────┬────────┬───────────────────────┬───────┬────────┬────────┬────────┬─────────┬──────────────┬───────────┐
+│ (index) │ set    │ method                │ files │ parts  │ groups │ copies │ outside │ outsideRigid │ undecided │
+├─────────┼────────┼───────────────────────┼───────┼────────┼────────┼────────┼─────────┼──────────────┼───────────┤
+│ 0       │ 'open' │ 'Proposed (recorded)' │ 17    │ 422472 │ 24612  │ 397860 │ 0       │ 0            │ 0         │
+└─────────┴────────┴───────────────────────┴───────┴────────┴────────┴────────┴─────────┴──────────────┴───────────┘

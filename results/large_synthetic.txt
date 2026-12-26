@@ -1,0 +1,13 @@
+pipe_rack.ifc: proposed | 31477 parts, 253 groups, 31224 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.786 mm
+industrial_building.ifc: proposed | 15690 parts, 136 groups, 15554 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.988 mm
+platform.ifc: proposed | 19144 parts, 172 groups, 18972 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.954 mm
+juice_processing.ifc: proposed | 52795 parts, 801 groups, 51994 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.990 mm
+milling.ifc: proposed | 28411 parts, 392 groups, 28019 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.989 mm
+crystallization.ifc: proposed | 33461 parts, 541 groups, 32920 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 1.000 mm
+boiler_house.ifc: proposed | 42530 parts, 564 groups, 41966 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 1.000 mm
+powerhouse.ifc: proposed | 40590 parts, 539 groups, 40051 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 1.000 mm
+┌─────────┬─────────────┬───────────────────────┬───────┬────────┬────────┬────────┬─────────┬──────────────┬───────────┐
+│ (index) │ set         │ method                │ files │ parts  │ groups │ copies │ outside │ outsideRigid │ undecided │
+├─────────┼─────────────┼───────────────────────┼───────┼────────┼────────┼────────┼─────────┼──────────────┼───────────┤
+│ 0       │ 'synthetic' │ 'Proposed (recorded)' │ 8     │ 264098 │ 3398   │ 260700 │ 0       │ 0            │ 0         │
+└─────────┴─────────────┴───────────────────────┴───────┴────────┴────────┴────────┴─────────┴──────────────┴───────────┘
