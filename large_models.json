@@ -1,0 +1,179 @@
+{
+ "open": {
+  "source": "https://huggingface.co/datasets/ifc-bench/ifc-bench",
+  "revision": "2cf7ed638dda9e2e5ab8ffbf235d66c938ad6bc1"
+ },
+ "synthetic": {
+  "license": "CC BY-NC 4.0",
+  "url": null
+ },
+ "files": [
+  {
+   "name": "sixty5_arc.ifc",
+   "set": "open",
+   "path": "projects/sixty5/arc.ifc",
+   "bytes": 342657851,
+   "sha256": "e91ddbbd672bbde946af14631de4c732f0cf8a7cfae5dbbf06fbeab03b5c46df"
+  },
+  {
+   "name": "sixty5_electrical.ifc",
+   "set": "open",
+   "path": "projects/sixty5/electrical.ifc",
+   "bytes": 97058912,
+   "sha256": "adb8d5eda2c706a1fded2a00bd38d845e35f513e2f6ba048fc6228274dfb3986"
+  },
+  {
+   "name": "sixty5_facade.ifc",
+   "set": "open",
+   "path": "projects/sixty5/facade.ifc",
+   "bytes": 6067026,
+   "sha256": "a9a1b20214da8ac1e1bea1f8670bef24f20a0d53a8ebaef4eb20b5a447640c79"
+  },
+  {
+   "name": "sixty5_kitchen.ifc",
+   "set": "open",
+   "path": "projects/sixty5/kitchen.ifc",
+   "bytes": 49670229,
+   "sha256": "1905b992071729d1c780b18f6103e4d1d08307a4707d5f33a4413216f36776ac"
+  },
+  {
+   "name": "sixty5_plumbing.ifc",
+   "set": "open",
+   "path": "projects/sixty5/plumbing.ifc",
+   "bytes": 222099255,
+   "sha256": "15382b06d0a63464b95ba451ce7d5fa981bf6c236ebe3f4f62bb9d2b9abfd821"
+  },
+  {
+   "name": "sixty5_str.ifc",
+   "set": "open",
+   "path": "projects/sixty5/str.ifc",
+   "bytes": 7422441,
+   "sha256": "79f294c643438ac7a494e4871857244c2de0eefa536eda5977af20640a301a22"
+  },
+  {
+   "name": "sixty5_ventilation.ifc",
+   "set": "open",
+   "path": "projects/sixty5/ventilation.ifc",
+   "bytes": 114891068,
+   "sha256": "c78f6ad085961500f0890bbffda9e171c1342c5865ca152f64098dd4da644cca"
+  },
+  {
+   "name": "dental_clinic_arc.ifc",
+   "set": "open",
+   "path": "projects/dental_clinic/arc.ifc",
+   "bytes": 13208096,
+   "sha256": "b90fe57b8aa9329d762a564770e697d4f7357677484e3a78ede4ab6d2163c0c0"
+  },
+  {
+   "name": "dental_clinic_mep.ifc",
+   "set": "open",
+   "path": "projects/dental_clinic/mep.ifc",
+   "bytes": 125780663,
+   "sha256": "72bdbfeb104d044bcd1ae644f9a5c6e72fd7750c2fd15fe98de2c53a04850e8d"
+  },
+  {
+   "name": "dental_clinic_str.ifc",
+   "set": "open",
+   "path": "projects/dental_clinic/str.ifc",
+   "bytes": 19375987,
+   "sha256": "3351ee3bd19aea39167ba466237fe06de64ea391b0a31b0aacc017c84311e14d"
+  },
+  {
+   "name": "west_riverside_hospital_arc_ifc4.ifc",
+   "set": "open",
+   "path": "projects/west_riverside_hospital/arc_ifc4.ifc",
+   "bytes": 80937122,
+   "sha256": "230afa4d72a59c9ce18cdd9a7bc7c5c3e409a46078de6e14b19741b4cf92cf09"
+  },
+  {
+   "name": "west_riverside_hospital_elec_ifc4.ifc",
+   "set": "open",
+   "path": "projects/west_riverside_hospital/elec_ifc4.ifc",
+   "bytes": 4435308,
+   "sha256": "8e404c4e4c9085338383a89ae57a3a31ebe96ee406214392a1bf69a6775dcecc"
+  },
+  {
+   "name": "west_riverside_hospital_fire_ifc4.ifc",
+   "set": "open",
+   "path": "projects/west_riverside_hospital/fire_ifc4.ifc",
+   "bytes": 905021,
+   "sha256": "f04e6fb62ad10cd78177d1d390758e912e3ad65881a184cca8ea1da07c59ae23"
+  },
+  {
+   "name": "west_riverside_hospital_mech_ifc4.ifc",
+   "set": "open",
+   "path": "projects/west_riverside_hospital/mech_ifc4.ifc",
+   "bytes": 73047260,
+   "sha256": "04a29bc312fe0b026634ad86390e8b72c1d1c1765255351f787503d3d8ce1c13"
+  },
+  {
+   "name": "west_riverside_hospital_plumb_ifc4.ifc",
+   "set": "open",
+   "path": "projects/west_riverside_hospital/plumb_ifc4.ifc",
+   "bytes": 23762808,
+   "sha256": "bb53f0eb8f7295e91e0fb6ec6b79a30022a2e0e248714aab6bb1a8930c4793dd"
+  },
+  {
+   "name": "west_riverside_hospital_sprinkle_ifc4.ifc",
+   "set": "open",
+   "path": "projects/west_riverside_hospital/sprinkle_ifc4.ifc",
+   "bytes": 33990094,
+   "sha256": "0e30c25a77ebcd75b2fc3a6cb87dc3891bd476f60a269e36eb5e0149bcc06ea7"
+  },
+  {
+   "name": "west_riverside_hospital_str_ifc4.ifc",
+   "set": "open",
+   "path": "projects/west_riverside_hospital/str_ifc4.ifc",
+   "bytes": 6484576,
+   "sha256": "7eed88eb21dafdc5a5950d9b1ee18df3fd00fcd376a14fd1bae80658e371975e"
+  },
+  {
+   "name": "pipe_rack.ifc",
+   "set": "synthetic",
+   "bytes": 174160447,
+   "sha256": "7b2c2ef3e4939d676c14ce8ce9797e25478c87fa65f702df106f70c93f9adf68"
+  },
+  {
+   "name": "industrial_building.ifc",
+   "set": "synthetic",
+   "bytes": 89825346,
+   "sha256": "c943e4be7e6417c4f0d848a39fc74b64585445c1e0f172af1be5222cb6d9dfbd"
+  },
+  {
+   "name": "platform.ifc",
+   "set": "synthetic",
+   "bytes": 99966719,
+   "sha256": "65993f1d111a8e6733e091dcef1b5f1d86659bd1e81517441076f7e169dbf0ff"
+  },
+  {
+   "name": "juice_processing.ifc",
+   "set": "synthetic",
+   "bytes": 336217345,
+   "sha256": "da22183c8f6d7e618a416748ff5b772f287e64365d4f7881985e2d27abea3cbb"
+  },
+  {
+   "name": "milling.ifc",
+   "set": "synthetic",
+   "bytes": 326097299,
+   "sha256": "3a0a1b8265edba38fca6f8659e6665edec811033466c701974c9f8af1171b551"
+  },
+  {
+   "name": "crystallization.ifc",
+   "set": "synthetic",
+   "bytes": 212627228,
+   "sha256": "b74e4d53d582bbc42b9b16d14c1d58e44b409ba63fa5d40742e75955e4f0a6a3"
+  },
+  {
+   "name": "boiler_house.ifc",
+   "set": "synthetic",
+   "bytes": 405955477,
+   "sha256": "725c36a7a50c6c17908619ffa07c92e9dac242596049006b39d0ca0dcb6c8272"
+  },
+  {
+   "name": "powerhouse.ifc",
+   "set": "synthetic",
+   "bytes": 258415345,
+   "sha256": "4dbe856359e2d85a19bfe206a18ecd40b6d91a07173a369b3bbc63e6fd66e9eb"
+  }
+ ]
+}
