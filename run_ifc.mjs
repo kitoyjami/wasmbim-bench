@@ -12,8 +12,8 @@ for (const f of files) {
   const parts = await readIfc(url), row = [];
   for (const m of chosen) {
     const s = m === 'proposed' ? recordedSession(JSON.parse(fs.readFileSync(new URL(`./answers/${f.name}.json`, import.meta.url))).sessions[0]) : createSession(m);
-    const { summary: r } = runAndVerify(s, parts), t = (total[m] ??= { method: names[m], parts: 0, groups: 0, copies: 0, outside: 0, undecided: 0, outsideRigid: 0, worst_mm: 0 });
-    for (const k of ['parts', 'groups', 'copies', 'outside', 'undecided', 'outsideRigid']) t[k] += r[k]; t.worst_mm = Math.max(t.worst_mm, r.worst_mm);
+    const { summary: r } = runAndVerify(s, parts), t = (total[m] ??= { method: names[m], parts: 0, groups: 0, copies: 0, outside: 0, undecided: 0, outsideRigid: 0, different: 0, worst_mm: 0 });
+    for (const k of ['parts', 'groups', 'copies', 'outside', 'undecided', 'outsideRigid', 'different']) t[k] += r[k]; t.worst_mm = Math.max(t.worst_mm, r.worst_mm);
     row.push(`${m} ${r.groups} groups, ${r.outside} outside`);
   }
   console.log(`${f.name}: ${parts.length} parts | ${row.join(' | ')}`);

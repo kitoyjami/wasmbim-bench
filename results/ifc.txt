@@ -18,14 +18,14 @@ ifc4x3_Infra-Landscaping.ifc: 109 parts | proposed 28 groups, 0 outside | ivson 
 ifc4x3_Infra-Plumbing.ifc: 61 parts | proposed 9 groups, 0 outside | ivson 9 groups, 0 outside | sun 10 groups, 0 outside | sun-literal 21 groups, 0 outside | rigid 9 groups, 0 outside | vonthron 9 groups, 0 outside | liu 5 groups, 30 outside
 ifc4x3_Infra-Rail.ifc: 73 parts | proposed 4 groups, 0 outside | ivson 5 groups, 0 outside | sun 5 groups, 0 outside | sun-literal 9 groups, 0 outside | rigid 5 groups, 0 outside | vonthron 5 groups, 0 outside | liu 4 groups, 0 outside
 ifc4x3_Infra-Road.ifc: 65 parts | proposed 17 groups, 0 outside | ivson 34 groups, 0 outside | sun 20 groups, 0 outside | sun-literal 31 groups, 0 outside | rigid 19 groups, 0 outside | vonthron 19 groups, 0 outside | liu 11 groups, 16 outside
-┌─────────┬───────────────────────────┬───────┬────────┬────────┬─────────┬───────────┬──────────────┬───────────────────────┐
-│ (index) │ method                    │ parts │ groups │ copies │ outside │ undecided │ outsideRigid │ worst_mm              │
-├─────────┼───────────────────────────┼───────┼────────┼────────┼─────────┼───────────┼──────────────┼───────────────────────┤
-│ 0       │ 'Proposed (recorded)'     │ 986   │ 301    │ 685    │ 0       │ 0         │ 0            │ 0.027021688398847322  │
-│ 1       │ 'Ivson-Celes (affine)'    │ 986   │ 330    │ 656    │ 4       │ 0         │ 103          │ 6.000537003925497     │
-│ 2       │ 'Z. Sun et al.'           │ 986   │ 337    │ 649    │ 0       │ 0         │ 0            │ 0.9938913366632612    │
-│ 3       │ 'Z. Sun et al. (literal)' │ 986   │ 485    │ 501    │ 0       │ 0         │ 2            │ 0.026092154928925     │
-│ 4       │ 'Rigid variant'           │ 986   │ 345    │ 641    │ 0       │ 0         │ 0            │ 0.00270209393521074   │
-│ 5       │ 'Vonthron et al.'         │ 986   │ 345    │ 641    │ 0       │ 0         │ 0            │ 0.0029172207554347624 │
-│ 6       │ 'Liu et al.'              │ 986   │ 167    │ 819    │ 283     │ 0         │ 283          │ 10141.265638535306    │
-└─────────┴───────────────────────────┴───────┴────────┴────────┴─────────┴───────────┴──────────────┴───────────────────────┘
+┌─────────┬───────────────────────────┬───────┬────────┬────────┬─────────┬───────────┬──────────────┬───────────┬───────────────────────┐
+│ (index) │ method                    │ parts │ groups │ copies │ outside │ undecided │ outsideRigid │ different │ worst_mm              │
+├─────────┼───────────────────────────┼───────┼────────┼────────┼─────────┼───────────┼──────────────┼───────────┼───────────────────────┤
+│ 0       │ 'Proposed (recorded)'     │ 986   │ 301    │ 685    │ 0       │ 0         │ 0            │ 0         │ 0.027021688398847322  │
+│ 1       │ 'Ivson-Celes (affine)'    │ 986   │ 330    │ 656    │ 4       │ 0         │ 103          │ 79        │ 6.000537003925497     │
+│ 2       │ 'Z. Sun et al.'           │ 986   │ 337    │ 649    │ 0       │ 0         │ 0            │ 0         │ 0.9938913366632612    │
+│ 3       │ 'Z. Sun et al. (literal)' │ 986   │ 485    │ 501    │ 0       │ 0         │ 2            │ 0         │ 0.026092154928925     │
+│ 4       │ 'Rigid variant'           │ 986   │ 345    │ 641    │ 0       │ 0         │ 0            │ 0         │ 0.00270209393521074   │
+│ 5       │ 'Vonthron et al.'         │ 986   │ 345    │ 641    │ 0       │ 0         │ 0            │ 0         │ 0.0029172207554347624 │
+│ 6       │ 'Liu et al.'              │ 986   │ 167    │ 819    │ 283     │ 0         │ 283          │ 239       │ 10141.265638535306    │
+└─────────┴───────────────────────────┴───────┴────────┴────────┴─────────┴───────────┴──────────────┴───────────┴───────────────────────┘

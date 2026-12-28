@@ -25,9 +25,9 @@ if (args[0] === '--one') {
     const p = spawnSync(process.execPath, ['--max-old-space-size=8192', fileURLToPath(import.meta.url), '--one', f.name, ...methods], { encoding: 'utf8', maxBuffer: 1e8, stdio: ['ignore', 'pipe', 'inherit'] });
     const rows = p.stdout.split('\n').filter((l) => l.startsWith('{')).map(JSON.parse); if (p.status || rows.length !== methods.length) console.log(`${f.name}: NOT FINISHED`);
     for (const r of rows) {
-      console.log(`${f.name}: ${r.method} | ${r.parts} parts, ${r.groups} groups, ${r.copies} copies, ${r.outside} outside 1 mm, ${r.outsideRigid} outside with a rigid motion, ${r.undecided} undecided, worst ${r.worst_mm.toFixed(3)} mm`);
-      const t = (total[`${f.set} ${r.method}`] ??= { set: f.set, method: names[r.method], files: 0, parts: 0, groups: 0, copies: 0, outside: 0, outsideRigid: 0, undecided: 0 });
-      t.files++; for (const k of ['parts', 'groups', 'copies', 'outside', 'outsideRigid', 'undecided']) t[k] += r[k];
+      console.log(`${f.name}: ${r.method} | ${r.parts} parts, ${r.groups} groups, ${r.copies} copies, ${r.outside} outside 1 mm, ${r.outsideRigid} outside with a rigid motion, ${r.different} proven different, ${r.undecided} undecided, worst ${r.worst_mm.toFixed(3)} mm`);
+      const t = (total[`${f.set} ${r.method}`] ??= { set: f.set, method: names[r.method], files: 0, parts: 0, groups: 0, copies: 0, outside: 0, outsideRigid: 0, different: 0, undecided: 0 });
+      t.files++; for (const k of ['parts', 'groups', 'copies', 'outside', 'outsideRigid', 'different', 'undecided']) t[k] += r[k];
     }
   }
   console.table(Object.values(total));

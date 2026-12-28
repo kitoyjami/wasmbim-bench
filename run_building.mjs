@@ -13,6 +13,6 @@ for (const [title, s] of [['Apartment building', ''], ['House with shop', '_2']]
   console.log(title);
   console.table(chosen.map((m) => {
     const { summary: r } = runAndVerify(m === 'proposed' ? recordedSession(rec) : createSession(m), parts);
-    return { method: names[m], parts: r.parts, groups: r.groups, copies: r.copies, 'outside 1 mm': r.outside, 'outside, rigid motion': r.outsideRigid, undecided: r.undecided };
+    return { method: names[m], parts: r.parts, groups: r.groups, copies: r.copies, 'outside 1 mm': r.outside, 'outside, rigid motion': r.outsideRigid, 'proven different': r.different, undecided: r.undecided };
   }));
 }

@@ -50,8 +50,10 @@ skipped and counted. Surface checks of more than 4e7 point-triangle pairs are le
 
 - **outside 1 mm**: copies outside the tolerance with the motion returned by the method, which may include scale, shear or reflection.
 - **outside, rigid motion** (`outsideRigid`): copies outside the tolerance with the closest rigid motion. For symmetric parts another rigid motion might
-  still fit, so this is an upper bound. The manuscript reports a stricter count, which also tries the motion found by the engine, and the column
-  "proven different", based on part diameters. Neither is computed here.
+  still fit, so this is an upper bound. The manuscript reports a stricter count, which also tries the motion found by the engine; that count is not
+  computed here.
+- **proven different** (`different`): of those, copies whose diameters (largest distance between two vertices) differ by more than twice the tolerance,
+  so no rigid motion can fit. It does not need the engine.
 - Parts without geometry are left out by `lib/ifc.mjs`, as in Tables 2 and 3.
 - **undecided**: pairs too large for the surface check.
 
@@ -64,5 +66,5 @@ the column-major 4x4 matrix that moves the first part of that group onto this on
 
 ## Not included
 
-The other 31 models of the main set of 52, some of them private, the parts removed from the two buildings, and any result that identifies the private models.
+The other 29 models of the main set of 50, some of them private, the parts removed from the two buildings, and any result that identifies the private models.
 The figures for the whole buildings in the manuscript (4,953 and 4,358 parts) therefore cannot be reproduced from this package.
