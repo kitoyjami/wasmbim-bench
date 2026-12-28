@@ -17,7 +17,7 @@ motion that moves the first part of the group onto it. The answers can be checke
 | `LICENSE`, `THIRD_PARTY.md` | Licence of the code (MIT) and notice of the code one baseline was rewritten from |
 | `LICENSE_MODELS.md` | Licence of the data: the eight synthetic models, `building/` and `answers/` (CC BY-NC 4.0) |
 | `building/` | Construction elements of the two buildings of the manuscript (`parts.json.gz`, apartments, 444 parts; `parts_2.json.gz`, house with shop, 901 parts): walls, slabs, beams, columns, members, plates, railings and stairs, modelled by the author. Furniture, fixtures, doors and generic objects were removed because some come from third-party catalogues |
-| `results/` | Expected output of the programs (`large_*.txt` with `MAX_PAIRS=1e11`) |
+| `results/` | Expected output of the programs. `large_open.txt` and `large_synthetic.txt` hold the five methods of Table 3, with `MAX_PAIRS=1e11` |
 
 ## Run
 
@@ -41,6 +41,7 @@ npm run download-large                        # 17 open files, about 1.2 GB
 npm run download-large -- <folder or address> # eight synthetic models, from the .ifc.gz files (0.3 GB; 1.9 GB expanded)
 npm run large                                 # checks the recorded answers on every file present
 npm run large -- synthetic sun vonthron       # other methods on one set; a file name also works
+npm run large -- open proposed ivson sun rigid vonthron   # the open half of Table 3, as in results/large_open.txt
 ```
 
 Each file runs in its own process; the largest ones need about 4 GB of free memory. web-ifc cannot read 22 elements of one Dental Clinic file: they are

@@ -1,23 +1,94 @@
-sixty5_arc.ifc: proposed | 42140 parts, 2776 groups, 39364 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 1.000 mm
-sixty5_electrical.ifc: proposed | 79193 parts, 577 groups, 78616 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 1.000 mm
-sixty5_facade.ifc: proposed | 1055 parts, 63 groups, 992 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.006 mm
-sixty5_kitchen.ifc: proposed | 46573 parts, 399 groups, 46174 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.962 mm
-sixty5_plumbing.ifc: proposed | 71943 parts, 2222 groups, 69721 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 1.000 mm
-sixty5_str.ifc: proposed | 1384 parts, 272 groups, 1112 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.977 mm
-sixty5_ventilation.ifc: proposed | 38048 parts, 1172 groups, 36876 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 1.000 mm
-dental_clinic_arc.ifc: proposed | 4363 parts, 1354 groups, 3009 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 1.000 mm
-22 elements skipped: web-ifc cannot read them
-dental_clinic_mep.ifc: proposed | 34735 parts, 5996 groups, 28739 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.998 mm
-dental_clinic_str.ifc: proposed | 8569 parts, 238 groups, 8331 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.987 mm
-west_riverside_hospital_arc_ifc4.ifc: proposed | 31036 parts, 2738 groups, 28298 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.995 mm
-west_riverside_hospital_elec_ifc4.ifc: proposed | 5313 parts, 124 groups, 5189 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.901 mm
-west_riverside_hospital_fire_ifc4.ifc: proposed | 1021 parts, 29 groups, 992 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.200 mm
-west_riverside_hospital_mech_ifc4.ifc: proposed | 22041 parts, 3788 groups, 18253 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.987 mm
-west_riverside_hospital_plumb_ifc4.ifc: proposed | 11070 parts, 522 groups, 10548 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 1.000 mm
-west_riverside_hospital_sprinkle_ifc4.ifc: proposed | 21063 parts, 1828 groups, 19235 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.998 mm
-west_riverside_hospital_str_ifc4.ifc: proposed | 2925 parts, 514 groups, 2411 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.962 mm
-┌─────────┬────────┬───────────────────────┬───────┬────────┬────────┬────────┬─────────┬──────────────┬───────────┐
-│ (index) │ set    │ method                │ files │ parts  │ groups │ copies │ outside │ outsideRigid │ undecided │
-├─────────┼────────┼───────────────────────┼───────┼────────┼────────┼────────┼─────────┼──────────────┼───────────┤
-│ 0       │ 'open' │ 'Proposed (recorded)' │ 17    │ 422472 │ 24612  │ 397860 │ 0       │ 0            │ 0         │
-└─────────┴────────┴───────────────────────┴───────┴────────┴────────┴────────┴─────────┴──────────────┴───────────┘
+sixty5_arc.ifc: proposed | 42140 parts, 2776 groups, 39364 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 1.000 mm
+sixty5_arc.ifc: ivson | 42140 parts, 1829 groups, 40311 copies, 2378 outside 1 mm, 28125 outside with a rigid motion, 26815 proven different, 0 undecided, worst 12.729 mm
+sixty5_arc.ifc: sun | 42140 parts, 3691 groups, 38449 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 1.000 mm
+sixty5_arc.ifc: rigid | 42140 parts, 3891 groups, 38249 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 1.000 mm
+sixty5_arc.ifc: vonthron | 42140 parts, 3878 groups, 38262 copies, 0 outside 1 mm, 1057 outside with a rigid motion, 1028 proven different, 0 undecided, worst 1.000 mm
+sixty5_electrical.ifc: proposed | 79193 parts, 577 groups, 78616 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 1.000 mm
+sixty5_electrical.ifc: ivson | 79193 parts, 191 groups, 79002 copies, 30622 outside 1 mm, 43204 outside with a rigid motion, 38737 proven different, 0 undecided, worst 9.958 mm
+sixty5_electrical.ifc: sun | 79193 parts, 736 groups, 78457 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.996 mm
+sixty5_electrical.ifc: rigid | 79193 parts, 761 groups, 78432 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.996 mm
+sixty5_electrical.ifc: vonthron | 79193 parts, 498 groups, 78695 copies, 0 outside 1 mm, 7668 outside with a rigid motion, 7634 proven different, 0 undecided, worst 0.997 mm
+sixty5_facade.ifc: proposed | 1055 parts, 63 groups, 992 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.006 mm
+sixty5_facade.ifc: ivson | 1055 parts, 71 groups, 984 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.002 mm
+sixty5_facade.ifc: sun | 1055 parts, 71 groups, 984 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.003 mm
+sixty5_facade.ifc: rigid | 1055 parts, 71 groups, 984 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.002 mm
+sixty5_facade.ifc: vonthron | 1055 parts, 71 groups, 984 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.002 mm
+sixty5_kitchen.ifc: proposed | 46573 parts, 399 groups, 46174 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.962 mm
+sixty5_kitchen.ifc: ivson | 46573 parts, 28770 groups, 17803 copies, 6116 outside 1 mm, 9814 outside with a rigid motion, 8509 proven different, 0 undecided, worst 14.137 mm
+sixty5_kitchen.ifc: sun | 46573 parts, 1067 groups, 45506 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.992 mm
+sixty5_kitchen.ifc: rigid | 46573 parts, 3223 groups, 43350 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 1.000 mm
+sixty5_kitchen.ifc: vonthron | 46573 parts, 3225 groups, 43348 copies, 0 outside 1 mm, 6825 outside with a rigid motion, 6825 proven different, 0 undecided, worst 0.994 mm
+sixty5_plumbing.ifc: proposed | 71943 parts, 2222 groups, 69721 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 1.000 mm
+sixty5_plumbing.ifc: ivson | 71943 parts, 603 groups, 71340 copies, 20572 outside 1 mm, 53200 outside with a rigid motion, 50451 proven different, 0 undecided, worst 18.551 mm
+sixty5_plumbing.ifc: sun | 71943 parts, 3311 groups, 68632 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 1.000 mm
+sixty5_plumbing.ifc: rigid | 71943 parts, 2678 groups, 69265 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 1.000 mm
+sixty5_plumbing.ifc: vonthron | 71943 parts, 1671 groups, 70272 copies, 0 outside 1 mm, 16001 outside with a rigid motion, 15967 proven different, 0 undecided, worst 1.000 mm
+sixty5_str.ifc: proposed | 1384 parts, 272 groups, 1112 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.977 mm
+sixty5_str.ifc: ivson | 1384 parts, 182 groups, 1202 copies, 427 outside 1 mm, 896 outside with a rigid motion, 851 proven different, 0 undecided, worst 12.716 mm
+sixty5_str.ifc: sun | 1384 parts, 320 groups, 1064 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.420 mm
+sixty5_str.ifc: rigid | 1384 parts, 328 groups, 1056 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.970 mm
+sixty5_str.ifc: vonthron | 1384 parts, 333 groups, 1051 copies, 0 outside 1 mm, 2 outside with a rigid motion, 1 proven different, 0 undecided, worst 0.928 mm
+sixty5_ventilation.ifc: proposed | 38048 parts, 1172 groups, 36876 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 1.000 mm
+sixty5_ventilation.ifc: ivson | 38048 parts, 506 groups, 37542 copies, 5054 outside 1 mm, 19511 outside with a rigid motion, 18679 proven different, 0 undecided, worst 11.052 mm
+sixty5_ventilation.ifc: sun | 38048 parts, 1476 groups, 36572 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.999 mm
+sixty5_ventilation.ifc: rigid | 38048 parts, 1351 groups, 36697 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.999 mm
+sixty5_ventilation.ifc: vonthron | 38048 parts, 1034 groups, 37014 copies, 0 outside 1 mm, 3926 outside with a rigid motion, 3923 proven different, 0 undecided, worst 0.996 mm
+dental_clinic_arc.ifc: proposed | 4363 parts, 1354 groups, 3009 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 1.000 mm
+dental_clinic_arc.ifc: ivson | 4363 parts, 521 groups, 3842 copies, 394 outside 1 mm, 2783 outside with a rigid motion, 2718 proven different, 0 undecided, worst 13.370 mm
+dental_clinic_arc.ifc: sun | 4363 parts, 1430 groups, 2933 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.989 mm
+dental_clinic_arc.ifc: rigid | 4363 parts, 1466 groups, 2897 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.947 mm
+dental_clinic_arc.ifc: vonthron | 4363 parts, 1431 groups, 2932 copies, 0 outside 1 mm, 158 outside with a rigid motion, 153 proven different, 0 undecided, worst 0.968 mm
+dental_clinic_mep.ifc: proposed | 34735 parts, 5996 groups, 28739 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.998 mm
+dental_clinic_mep.ifc: ivson | 34735 parts, 1398 groups, 33337 copies, 6146 outside 1 mm, 18742 outside with a rigid motion, 18624 proven different, 0 undecided, worst 28.467 mm
+dental_clinic_mep.ifc: sun | 34735 parts, 6673 groups, 28062 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.999 mm
+dental_clinic_mep.ifc: rigid | 34735 parts, 7021 groups, 27714 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.998 mm
+dental_clinic_mep.ifc: vonthron | 34735 parts, 5003 groups, 29732 copies, 0 outside 1 mm, 4889 outside with a rigid motion, 4870 proven different, 0 undecided, worst 1.000 mm
+dental_clinic_str.ifc: proposed | 8569 parts, 238 groups, 8331 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.987 mm
+dental_clinic_str.ifc: ivson | 8569 parts, 56 groups, 8513 copies, 168 outside 1 mm, 6340 outside with a rigid motion, 6338 proven different, 0 undecided, worst 4.215 mm
+dental_clinic_str.ifc: sun | 8569 parts, 308 groups, 8261 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.987 mm
+dental_clinic_str.ifc: rigid | 8569 parts, 306 groups, 8263 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.987 mm
+dental_clinic_str.ifc: vonthron | 8569 parts, 305 groups, 8264 copies, 0 outside 1 mm, 955 outside with a rigid motion, 955 proven different, 0 undecided, worst 0.933 mm
+west_riverside_hospital_arc_ifc4.ifc: proposed | 31036 parts, 2738 groups, 28298 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.995 mm
+west_riverside_hospital_arc_ifc4.ifc: ivson | 31036 parts, 1416 groups, 29620 copies, 1820 outside 1 mm, 16793 outside with a rigid motion, 15432 proven different, 0 undecided, worst 15.156 mm
+west_riverside_hospital_arc_ifc4.ifc: sun | 31036 parts, 3231 groups, 27805 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.996 mm
+west_riverside_hospital_arc_ifc4.ifc: rigid | 31036 parts, 3231 groups, 27805 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.998 mm
+west_riverside_hospital_arc_ifc4.ifc: vonthron | 31036 parts, 3151 groups, 27885 copies, 0 outside 1 mm, 2283 outside with a rigid motion, 2182 proven different, 0 undecided, worst 1.000 mm
+west_riverside_hospital_elec_ifc4.ifc: proposed | 5313 parts, 124 groups, 5189 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.901 mm
+west_riverside_hospital_elec_ifc4.ifc: ivson | 5313 parts, 34 groups, 5279 copies, 2 outside 1 mm, 3903 outside with a rigid motion, 3638 proven different, 0 undecided, worst 6.176 mm
+west_riverside_hospital_elec_ifc4.ifc: sun | 5313 parts, 143 groups, 5170 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.901 mm
+west_riverside_hospital_elec_ifc4.ifc: rigid | 5313 parts, 136 groups, 5177 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.901 mm
+west_riverside_hospital_elec_ifc4.ifc: vonthron | 5313 parts, 140 groups, 5173 copies, 0 outside 1 mm, 8 outside with a rigid motion, 6 proven different, 0 undecided, worst 0.854 mm
+west_riverside_hospital_fire_ifc4.ifc: proposed | 1021 parts, 29 groups, 992 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.200 mm
+west_riverside_hospital_fire_ifc4.ifc: ivson | 1021 parts, 21 groups, 1000 copies, 4 outside 1 mm, 118 outside with a rigid motion, 118 proven different, 0 undecided, worst 1.588 mm
+west_riverside_hospital_fire_ifc4.ifc: sun | 1021 parts, 32 groups, 989 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.027 mm
+west_riverside_hospital_fire_ifc4.ifc: rigid | 1021 parts, 31 groups, 990 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.004 mm
+west_riverside_hospital_fire_ifc4.ifc: vonthron | 1021 parts, 34 groups, 987 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.004 mm
+west_riverside_hospital_mech_ifc4.ifc: proposed | 22041 parts, 3788 groups, 18253 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.987 mm
+west_riverside_hospital_mech_ifc4.ifc: ivson | 22041 parts, 626 groups, 21415 copies, 2043 outside 1 mm, 13183 outside with a rigid motion, 13127 proven different, 0 undecided, worst 14.784 mm
+west_riverside_hospital_mech_ifc4.ifc: sun | 22041 parts, 4080 groups, 17961 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.999 mm
+west_riverside_hospital_mech_ifc4.ifc: rigid | 22041 parts, 4043 groups, 17998 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.999 mm
+west_riverside_hospital_mech_ifc4.ifc: vonthron | 22041 parts, 2225 groups, 19816 copies, 0 outside 1 mm, 5816 outside with a rigid motion, 5782 proven different, 0 undecided, worst 1.000 mm
+west_riverside_hospital_plumb_ifc4.ifc: proposed | 11070 parts, 522 groups, 10548 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 1.000 mm
+west_riverside_hospital_plumb_ifc4.ifc: ivson | 11070 parts, 110 groups, 10960 copies, 135 outside 1 mm, 4886 outside with a rigid motion, 4872 proven different, 0 undecided, worst 8.958 mm
+west_riverside_hospital_plumb_ifc4.ifc: sun | 11070 parts, 557 groups, 10513 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.989 mm
+west_riverside_hospital_plumb_ifc4.ifc: rigid | 11070 parts, 541 groups, 10529 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.974 mm
+west_riverside_hospital_plumb_ifc4.ifc: vonthron | 11070 parts, 222 groups, 10848 copies, 0 outside 1 mm, 3860 outside with a rigid motion, 3858 proven different, 0 undecided, worst 0.996 mm
+west_riverside_hospital_sprinkle_ifc4.ifc: proposed | 21063 parts, 1828 groups, 19235 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.998 mm
+west_riverside_hospital_sprinkle_ifc4.ifc: ivson | 21063 parts, 223 groups, 20840 copies, 131 outside 1 mm, 6466 outside with a rigid motion, 6398 proven different, 0 undecided, worst 3.946 mm
+west_riverside_hospital_sprinkle_ifc4.ifc: sun | 21063 parts, 2116 groups, 18947 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 1.000 mm
+west_riverside_hospital_sprinkle_ifc4.ifc: rigid | 21063 parts, 1907 groups, 19156 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 1.000 mm
+west_riverside_hospital_sprinkle_ifc4.ifc: vonthron | 21063 parts, 592 groups, 20471 copies, 0 outside 1 mm, 5741 outside with a rigid motion, 5737 proven different, 0 undecided, worst 1.000 mm
+west_riverside_hospital_str_ifc4.ifc: proposed | 2925 parts, 514 groups, 2411 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.962 mm
+west_riverside_hospital_str_ifc4.ifc: ivson | 2925 parts, 68 groups, 2857 copies, 907 outside 1 mm, 2458 outside with a rigid motion, 2447 proven different, 0 undecided, worst 9.929 mm
+west_riverside_hospital_str_ifc4.ifc: sun | 2925 parts, 528 groups, 2397 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.962 mm
+west_riverside_hospital_str_ifc4.ifc: rigid | 2925 parts, 525 groups, 2400 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.962 mm
+west_riverside_hospital_str_ifc4.ifc: vonthron | 2925 parts, 421 groups, 2504 copies, 0 outside 1 mm, 729 outside with a rigid motion, 729 proven different, 0 undecided, worst 0.997 mm
+┌─────────┬────────┬────────────────────────┬───────┬────────┬────────┬────────┬─────────┬──────────────┬───────────┬───────────┐
+│ (index) │ set    │ method                 │ files │ parts  │ groups │ copies │ outside │ outsideRigid │ different │ undecided │
+├─────────┼────────┼────────────────────────┼───────┼────────┼────────┼────────┼─────────┼──────────────┼───────────┼───────────┤
+│ 0       │ 'open' │ 'Proposed (recorded)'  │ 17    │ 422472 │ 24612  │ 397860 │ 0       │ 0            │ 0         │ 0         │
+│ 1       │ 'open' │ 'Ivson-Celes (affine)' │ 17    │ 422472 │ 36625  │ 385847 │ 76919   │ 230422       │ 217754    │ 0         │
+│ 2       │ 'open' │ 'Z. Sun et al.'        │ 17    │ 422472 │ 29770  │ 392702 │ 0       │ 0            │ 0         │ 0         │
+│ 3       │ 'open' │ 'Rigid variant'        │ 17    │ 422472 │ 31510  │ 390962 │ 0       │ 0            │ 0         │ 0         │
+│ 4       │ 'open' │ 'Vonthron et al.'      │ 17    │ 422472 │ 24234  │ 398238 │ 0       │ 59918        │ 59650     │ 0         │
+└─────────┴────────┴────────────────────────┴───────┴────────┴────────┴────────┴─────────┴──────────────┴───────────┴───────────┘

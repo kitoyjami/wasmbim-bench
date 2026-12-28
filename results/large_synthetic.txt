@@ -1,13 +1,49 @@
-pipe_rack.ifc: proposed | 31477 parts, 253 groups, 31224 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.786 mm
-industrial_building.ifc: proposed | 15690 parts, 136 groups, 15554 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.988 mm
-platform.ifc: proposed | 19144 parts, 172 groups, 18972 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.954 mm
-juice_processing.ifc: proposed | 52795 parts, 801 groups, 51994 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.990 mm
-milling.ifc: proposed | 28411 parts, 392 groups, 28019 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 0.989 mm
-crystallization.ifc: proposed | 33461 parts, 541 groups, 32920 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 1.000 mm
-boiler_house.ifc: proposed | 42530 parts, 564 groups, 41966 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 1.000 mm
-powerhouse.ifc: proposed | 40590 parts, 539 groups, 40051 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 undecided, worst 1.000 mm
-┌─────────┬─────────────┬───────────────────────┬───────┬────────┬────────┬────────┬─────────┬──────────────┬───────────┐
-│ (index) │ set         │ method                │ files │ parts  │ groups │ copies │ outside │ outsideRigid │ undecided │
-├─────────┼─────────────┼───────────────────────┼───────┼────────┼────────┼────────┼─────────┼──────────────┼───────────┤
-│ 0       │ 'synthetic' │ 'Proposed (recorded)' │ 8     │ 264098 │ 3398   │ 260700 │ 0       │ 0            │ 0         │
-└─────────┴─────────────┴───────────────────────┴───────┴────────┴────────┴────────┴─────────┴──────────────┴───────────┘
+pipe_rack.ifc: proposed | 31477 parts, 253 groups, 31224 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.786 mm
+pipe_rack.ifc: ivson | 31477 parts, 432 groups, 31045 copies, 1782 outside 1 mm, 22332 outside with a rigid motion, 21700 proven different, 0 undecided, worst 2.729 mm
+pipe_rack.ifc: sun | 31477 parts, 462 groups, 31015 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.944 mm
+pipe_rack.ifc: rigid | 31477 parts, 750 groups, 30727 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.870 mm
+pipe_rack.ifc: vonthron | 31477 parts, 712 groups, 30765 copies, 0 outside 1 mm, 11919 outside with a rigid motion, 11919 proven different, 0 undecided, worst 1.000 mm
+industrial_building.ifc: proposed | 15690 parts, 136 groups, 15554 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.988 mm
+industrial_building.ifc: ivson | 15690 parts, 295 groups, 15395 copies, 50 outside 1 mm, 13184 outside with a rigid motion, 12298 proven different, 0 undecided, worst 10.285 mm
+industrial_building.ifc: sun | 15690 parts, 254 groups, 15436 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.778 mm
+industrial_building.ifc: rigid | 15690 parts, 437 groups, 15253 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.988 mm
+industrial_building.ifc: vonthron | 15690 parts, 428 groups, 15262 copies, 0 outside 1 mm, 9542 outside with a rigid motion, 9542 proven different, 0 undecided, worst 0.931 mm
+platform.ifc: proposed | 19144 parts, 172 groups, 18972 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.954 mm
+platform.ifc: ivson | 19144 parts, 233 groups, 18911 copies, 64 outside 1 mm, 16842 outside with a rigid motion, 16842 proven different, 0 undecided, worst 12.696 mm
+platform.ifc: sun | 19144 parts, 251 groups, 18893 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.760 mm
+platform.ifc: rigid | 19144 parts, 395 groups, 18749 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.954 mm
+platform.ifc: vonthron | 19144 parts, 371 groups, 18773 copies, 0 outside 1 mm, 12182 outside with a rigid motion, 12182 proven different, 0 undecided, worst 0.990 mm
+juice_processing.ifc: proposed | 52795 parts, 801 groups, 51994 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.990 mm
+juice_processing.ifc: ivson | 52795 parts, 602 groups, 52193 copies, 964 outside 1 mm, 44767 outside with a rigid motion, 43623 proven different, 0 undecided, worst 14.769 mm
+juice_processing.ifc: sun | 52795 parts, 1099 groups, 51696 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.991 mm
+juice_processing.ifc: rigid | 52795 parts, 1329 groups, 51466 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 1.000 mm
+juice_processing.ifc: vonthron | 52795 parts, 1203 groups, 51592 copies, 0 outside 1 mm, 32720 outside with a rigid motion, 32720 proven different, 0 undecided, worst 0.998 mm
+milling.ifc: proposed | 28411 parts, 392 groups, 28019 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.989 mm
+milling.ifc: ivson | 28411 parts, 504 groups, 27907 copies, 1005 outside 1 mm, 21288 outside with a rigid motion, 19096 proven different, 0 undecided, worst 10.285 mm
+milling.ifc: sun | 28411 parts, 727 groups, 27684 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.933 mm
+milling.ifc: rigid | 28411 parts, 760 groups, 27651 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.988 mm
+milling.ifc: vonthron | 28411 parts, 859 groups, 27552 copies, 0 outside 1 mm, 15734 outside with a rigid motion, 15714 proven different, 0 undecided, worst 0.966 mm
+crystallization.ifc: proposed | 33461 parts, 541 groups, 32920 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 1.000 mm
+crystallization.ifc: ivson | 33461 parts, 466 groups, 32995 copies, 453 outside 1 mm, 23912 outside with a rigid motion, 21449 proven different, 0 undecided, worst 6.657 mm
+crystallization.ifc: sun | 33461 parts, 698 groups, 32763 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.985 mm
+crystallization.ifc: rigid | 33461 parts, 843 groups, 32618 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 1.000 mm
+crystallization.ifc: vonthron | 33461 parts, 785 groups, 32676 copies, 0 outside 1 mm, 16317 outside with a rigid motion, 16197 proven different, 0 undecided, worst 0.997 mm
+boiler_house.ifc: proposed | 42530 parts, 564 groups, 41966 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 1.000 mm
+boiler_house.ifc: ivson | 42530 parts, 463 groups, 42067 copies, 441 outside 1 mm, 31456 outside with a rigid motion, 30967 proven different, 0 undecided, worst 11.276 mm
+boiler_house.ifc: sun | 42530 parts, 743 groups, 41787 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.967 mm
+boiler_house.ifc: rigid | 42530 parts, 914 groups, 41616 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 1.000 mm
+boiler_house.ifc: vonthron | 42530 parts, 892 groups, 41638 copies, 0 outside 1 mm, 22693 outside with a rigid motion, 22093 proven different, 0 undecided, worst 0.997 mm
+powerhouse.ifc: proposed | 40590 parts, 539 groups, 40051 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 1.000 mm
+powerhouse.ifc: ivson | 40590 parts, 652 groups, 39938 copies, 1608 outside 1 mm, 29074 outside with a rigid motion, 26742 proven different, 0 undecided, worst 10.312 mm
+powerhouse.ifc: sun | 40590 parts, 762 groups, 39828 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 0.948 mm
+powerhouse.ifc: rigid | 40590 parts, 1052 groups, 39538 copies, 0 outside 1 mm, 0 outside with a rigid motion, 0 proven different, 0 undecided, worst 1.000 mm
+powerhouse.ifc: vonthron | 40590 parts, 999 groups, 39591 copies, 0 outside 1 mm, 18808 outside with a rigid motion, 18752 proven different, 0 undecided, worst 0.997 mm
+┌─────────┬─────────────┬────────────────────────┬───────┬────────┬────────┬────────┬─────────┬──────────────┬───────────┬───────────┐
+│ (index) │ set         │ method                 │ files │ parts  │ groups │ copies │ outside │ outsideRigid │ different │ undecided │
+├─────────┼─────────────┼────────────────────────┼───────┼────────┼────────┼────────┼─────────┼──────────────┼───────────┼───────────┤
+│ 0       │ 'synthetic' │ 'Proposed (recorded)'  │ 8     │ 264098 │ 3398   │ 260700 │ 0       │ 0            │ 0         │ 0         │
+│ 1       │ 'synthetic' │ 'Ivson-Celes (affine)' │ 8     │ 264098 │ 3647   │ 260451 │ 6367    │ 202855       │ 192717    │ 0         │
+│ 2       │ 'synthetic' │ 'Z. Sun et al.'        │ 8     │ 264098 │ 4996   │ 259102 │ 0       │ 0            │ 0         │ 0         │
+│ 3       │ 'synthetic' │ 'Rigid variant'        │ 8     │ 264098 │ 6480   │ 257618 │ 0       │ 0            │ 0         │ 0         │
+│ 4       │ 'synthetic' │ 'Vonthron et al.'      │ 8     │ 264098 │ 6249   │ 257849 │ 0       │ 139915       │ 139119    │ 0         │
+└─────────┴─────────────┴────────────────────────┴───────┴────────┴────────┴────────┴─────────┴──────────────┴───────────┴───────────┘
