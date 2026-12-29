@@ -38,7 +38,8 @@ npm run building       # construction elements of the two buildings, all methods
 
 ```
 npm run download-large                        # 17 open files, about 1.2 GB
-npm run download-large -- <folder or address> # eight synthetic models, from the .ifc.gz files (0.3 GB; 1.9 GB expanded)
+# eight synthetic models, from the files of release v1.0.0 (0.3 GB; 1.9 GB expanded). A local folder also works
+npm run download-large -- https://github.com/kitoyjami/wasmbim-bench/releases/download/v1.0.0
 npm run large                                 # checks the recorded answers on every file present
 npm run large -- synthetic sun vonthron       # other methods on one set; a file name also works
 npm run large -- open proposed ivson sun rigid vonthron   # the open half of Table 3, as in results/large_open.txt
